@@ -6,6 +6,7 @@ The plan was:
 1. Wrapper for Mono (v0.1.x)
 2. Wrapper for Flux (v0.2.x)
 3. Wrapper for Reactor-Core-Test
+4. Support for ExecutionContext based Scheduler
 
 ## Contribution
 
