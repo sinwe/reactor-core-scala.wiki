@@ -1,4 +1,4 @@
-# Welcome to the reactor-core-scala wiki!
+# Welcome to the reactor-core-scala!
 
 This project is a scala wrapper for reactor-core project.
 
