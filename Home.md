@@ -6,12 +6,13 @@ What has been done:
 
 1. Wrapper for Mono (v0.1.x) based on reactor-core 3.0.4.RELEASE
 2. Support for ExecutionContext based Scheduler
+3. Wrapper for Flux (v0.2.2) based on reactor-core 3.0.5.RELEASE
 
 The plan was:
 
-1. Wrapper for Flux (v0.2.x) based on reactor-core 3.0.5.RELEASE
+1. Update Wrappers based on reactor-core 3.0.6.RELEASE and removes deprecation and add new methods
 2. Wrapper for Reactor-Core-Test
-3. Complete scaladoc
+3. Complete scaladoc for Mono
 
 ## Contribution
 
