@@ -14,6 +14,13 @@ The plan was:
 2. Wrapper for Reactor-Core-Test
 3. Complete scaladoc for Mono
 
+## Releases
+
+| Wrapper Release | Reactor Release |
+-------------------------------------
+| v0.1.9          | 3.0.4.RELEASE   |
+| v0.2.2          | 3.0.5.RELEASE   |
+
 ## Contribution
 
 Contribution is always welcomed. Just fork this repo, amend, commit changes to your repo and raise pull request. Also every changes should be covered by test.
