@@ -17,7 +17,7 @@ The plan was:
 ## Releases
 
 | Wrapper Release | Reactor Release |
--------------------------------------
+|-----------------|-----------------|
 | v0.1.9          | 3.0.4.RELEASE   |
 | v0.2.2          | 3.0.5.RELEASE   |
 
